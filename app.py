@@ -8,9 +8,11 @@ from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 
 # Download required nltk packages
-nltk.download('punkt')
-nltk.download('stopwords')
+import nltk
 
+nltk.download('punkt')
+nltk.download('punkt_tab')
+nltk.download('stopwords')
 # Page settings
 st.set_page_config(
     page_title="SMS Spam Classifier",
